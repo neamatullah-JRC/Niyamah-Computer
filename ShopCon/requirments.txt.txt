@@ -1,0 +1,14 @@
+
+
+# Data handling
+pandas
+openpyxl
+
+# PDF generation
+reportlab
+
+# Image handling
+Pillow
+
+# Networking / API calls
+requests

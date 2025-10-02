@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Image",
+        "file": "imageprocess.py",
+        "class": "ImageCropperApp"
+    },
+    {
+        "name": "v2",
+        "file": "v2.py",
+        "class": "ImageCropApp"
+    },
+    {
+        "name": "deepv",
+        "file": "deepseekv2.py",
+        "class": "ProfessionalPhotoLayoutTool"
+    }
+]
